@@ -187,8 +187,8 @@ cp terraform.tfvars.example terraform.tfvars
    - `allowed_emails` の `you@example.com` を、自分のメールアドレスに書き換えます。画面にログインできるのは、ここに書いたアドレスだけです（画面からのサインアップはできないようにしてあります）
 
 ```hcl
-allowed_account_ids = ["123456789012"]
-allowed_emails      = ["your-name@example.ac.jp"]
+allowed_account_ids = ["865800240997"]
+allowed_emails      = ["r.hagimo124@gmail.jp"]
 ```
 
 3. 初期化して、書式と構文を確かめてから、変更計画を作ります
